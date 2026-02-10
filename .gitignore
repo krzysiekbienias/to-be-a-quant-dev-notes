@@ -1,0 +1,21 @@
+# TeXmaker build dir (internal preview junk)
+build/
+
+# Output: keep ONLY PDFs (ignore aux/log/etc in output)
+output/*
+!output/*.pdf
+
+# Just in case LaTeX junk appears in root
+*.aux
+*.log
+*.toc
+*.fls
+*.fdb_latexmk
+*.bbl
+*.blg
+*.synctex.gz
+*.dvi
+*.ps
+*.out
+*.bak
+*~
